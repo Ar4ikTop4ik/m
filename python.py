@@ -1,1 +1,1 @@
-print("Git-Exam!")
+print("Just-Git-Exam!")
